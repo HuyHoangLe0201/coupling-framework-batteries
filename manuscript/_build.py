@@ -14,10 +14,14 @@ Journal rules applied:
 """
 import io, os, re, subprocess, sys
 
-BASE = r"C:\Users\Le Huy Hoang\OneDrive\Tài liệu\deepseek-harness\default-workspace\research"
-SRC = BASE + r"\08-manuscript\_manuscript.src.md"      # source, holds [[key]] markers
-MS = BASE + r"\08-manuscript\manuscript.md"            # generated output
-BIB = BASE + r"\04-literature\references.bib"
+import os as _os
+
+_HERE = _os.environ.get("MANUSCRIPT_DIR") or _os.path.dirname(_os.path.abspath(__file__))
+
+BASE = _HERE
+SRC = _os.path.join(BASE, "_manuscript.src.md")   # source, holds [[key]] markers
+MS = _os.path.join(BASE, "manuscript.md")          # generated output
+BIB = _os.path.join(BASE, "wiley-njd", "references.bib")
 
 BUDGET = {"1.": 320, "2.": 400, "3.": 210, "4.": 560,
           "5.": 300, "6.": 230, "7.": 230, "8.": 170}

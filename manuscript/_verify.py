@@ -1,8 +1,12 @@
 import io, re
 
-base = r"C:\Users\Le Huy Hoang\OneDrive\Tài liệu\deepseek-harness\default-workspace\research"
-bib = io.open(base + r"\04-literature\references.bib", encoding="utf-8").read()
-ms = io.open(base + r"\08-manuscript\manuscript.md", encoding="utf-8").read()
+import os as _os
+
+_HERE = _os.environ.get("MANUSCRIPT_DIR") or _os.path.dirname(_os.path.abspath(__file__))
+
+base = _HERE
+bib = io.open(_os.path.join(base, "wiley-njd", "references.bib"), encoding="utf-8").read()
+ms = io.open(_os.path.join(base, "manuscript.md"), encoding="utf-8").read()
 
 # parse bib
 entries = {}

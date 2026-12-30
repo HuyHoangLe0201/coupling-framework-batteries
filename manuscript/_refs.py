@@ -7,9 +7,13 @@ citation order fixed in the manuscript body, applying the journal style:
 """
 import io, re
 
-BASE = r"C:\Users\Le Huy Hoang\OneDrive\Tài liệu\deepseek-harness\default-workspace\research"
-MS = BASE + r"\08-manuscript\manuscript.md"
-BIB = BASE + r"\04-literature\references.bib"
+import os as _os
+
+_HERE = _os.environ.get("MANUSCRIPT_DIR") or _os.path.dirname(_os.path.abspath(__file__))
+
+BASE = _HERE
+MS = _os.path.join(BASE, "manuscript.md")
+BIB = _os.path.join(BASE, "wiley-njd", "references.bib")
 
 ms = io.open(MS, encoding="utf-8").read()
 bib = io.open(BIB, encoding="utf-8").read()

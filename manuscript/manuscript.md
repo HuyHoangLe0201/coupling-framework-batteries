@@ -26,7 +26,7 @@ The gap shows as disagreement. Cells of identical chemistry, same materials and 
 
 The mechanisms feed one another: one mechanism's product changes the driving force for another (Figure 1c), so the set is a dynamical system with thresholds, not a list to sum. Each loop closes when the accumulated quantity overtakes the margin available for it: rate, temperature, voltage window, stack pressure, electrolyte volume, and the anode's own headroom above 0 V. These are set by design and use, not universal constants. The knee is therefore a design variable: that is the claim.
 
-Making the claim usable needs what a catalogue lacks: a unit in which every mechanism counts, and a diagram of which acts on which (Figure 1a). That unit is the capacity channel: loss of lithium inventory (LLI), loss of active material (LAM), or kinetic or polarization loss (KL).<sup>[4,5]</sup> The diagram runs through surface and overpotential.
+Making the claim usable needs what a catalogue lacks: a unit in which every mechanism counts, and a diagram of which acts on which (Figure 1a). That unit is the capacity channel: loss of lithium inventory (LLI), loss of active material (LAM), or kinetic or polarization loss (KL).<sup>[4–5]</sup> The diagram runs through surface and overpotential.
 
 Its absence shows as three reporting failures. Fade is quoted without rate, window, temperature, pressure, or format, so nominally identical results are incomparable.<sup>[6]</sup> Impedance rise is attributed to interphase growth without separating it from other sources, making the attribution unfalsifiable.<sup>[7]</sup> The knee is fitted, not derived.<sup>[8]</sup> Each reports a quantity without its margin.
 
@@ -54,7 +54,7 @@ One limitation applies. The decomposition is complete for capacity, not energy: 
 
 ## 3. Sources and sinks
 
-The four mechanisms of Figure 1a are not equivalent. Dissolution (M3) and fracture (M4) act as sources: they generate reactive surface, enlarging the area for parasitic reaction.<sup>[15]</sup> Interphase growth (M1) and plating (M2) act as sinks: they consume lithium inventory and electrolyte (Figure 1b).<sup>[16,17]</sup> Sources set gain and sinks the offset. The classification is imperfect: dead lithium is a sink that adds surface, and we retain that hybrid.
+The four mechanisms of Figure 1a are not equivalent. Dissolution (M3) and fracture (M4) act as sources: they generate reactive surface, enlarging the area for parasitic reaction.<sup>[15]</sup> Interphase growth (M1) and plating (M2) act as sinks: they consume lithium inventory and electrolyte (Figure 1b).<sup>[16–17]</sup> Sources set gain and sinks the offset. The classification is imperfect: dead lithium is a sink that adds surface, and we retain that hybrid.
 
 Independence has an exact operational meaning, and it fails. Were the four mechanisms independent, the loss with all four running would equal the sum measured one at a time. It does not: a cathode releasing manganese shortens the life of an anode it never touches, and a crack consumes inventory the fracture did not remove.<sup>[18]</sup> Independence is falsifiable and already refuted.
 
@@ -76,7 +76,7 @@ Each loop has four elements with an evidence grade: driving force, pathway, obse
 
 **Loop D. Electrolyte depletion → transport limitation → higher local overpotential → more plating and more interphase.** The driving force is consumption of salt and solvent by the accelerated reactions, plus transference-number polarization.<sup>[32–33]</sup> Transport limitation concentrates current on the electrode nearest the separator; fade scales with thickness, not chemistry. The loop closes when salt consumption outruns diffusion: a lean cell at 1 g Ah⁻¹ holds ~3.3 µmol/cm² of salt against the ~30 µmol/cm² that 0.8 mAh/cm² of inventory loss consumes, an 8.95-fold exceedance. Evidence grade: mechanism supported; feedback untested.
 
-Two loops carry a caveat. Loop A counts its sink as interphase-bound lithium, but titration gas chromatography counts unreacted Li⁰ as H₂; interphase-bound Li⁺ does not react with that reagent.<sup>[13]</sup> In lithium-metal cells unreacted Li⁰, not interphase-bound Li⁺, dominates the inactive lithium, so the field may have mis-partitioned, not mismeasured. Loop B's gain is the open question. The effect is not in doubt: manganese in solution raises parasitic current at graphite.<sup>[12]</sup> Missing is a scaling law for the magnitude, without which no account can say what the loop does to the trajectory. It is decidable: if spiking reproduces under 10% of the observed fade, the loop is unnecessary and the arrow points to cathode impedance.
+Two loops carry a caveat. Loop A counts its sink as interphase-bound lithium, but titration gas chromatography counts unreacted Li⁰ as H₂; interphase-bound Li⁺ does not react with that reagent.<sup>[33]</sup> In lithium-metal cells unreacted Li⁰, not interphase-bound Li⁺, dominates the inactive lithium, so the field may have mis-partitioned, not mismeasured. Loop B's gain is the open question. The effect is not in doubt: manganese in solution raises parasitic current at graphite.<sup>[25]</sup> Missing is a scaling law for the magnitude, without which no account can say what the loop does to the trajectory. It is decidable: if spiking reproduces under 10% of the observed fade, the loop is unnecessary and the arrow points to cathode impedance.
 
 ## 5. The knee as a design variable
 
@@ -141,7 +141,6 @@ This work received no specific funding from any agency in the public, commercial
 **Figure 1.** Four mechanisms, two state variables, four limiting conditions. Mechanism drawing: no computed curve, no lifetime. **(a)** Locus of each mechanism in a cell section. Dissolution (M3) and fracture (M4) generate reactive surface; interphase growth (M1) and plating (M2) consume lithium inventory and surface. **(b)** Interphase architecture: a dense inorganic sublayer of a few nanometers under a porous organic region of tens of nanometers, leaky, not blocking, so a film thicker than the tunneling limit keeps growing until the pore volume fills. **(c)** Sources feed one surface rail and sinks one overpotential rail, reducing four mechanisms to two. **(d)** Closure condition of each loop: the gap in each circle is the inequality under which the loop runs away. It marks onset, not termination. Schematic: no scale implied.
 
 ---
-
 
 ## References
 

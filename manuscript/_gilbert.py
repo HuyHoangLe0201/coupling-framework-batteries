@@ -1,4 +1,5 @@
 import io, re, json, urllib.request
+import os
 
 url = "https://api.openalex.org/works/doi:10.1149/2.1111702jes"
 raw = urllib.request.urlopen(url).read().decode("utf-8")
@@ -19,5 +20,5 @@ for probe in [
 ]:
     print(f"{probe[:60]!r:65s} -> {probe.lower() in abstract.lower()}")
 
-io.open(r"C:\Users\Le Huy Hoang\OneDrive\Tài liệu\deepseek-harness\default-workspace\research\08-manuscript\_gilbert_abstract.txt",
+io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "_gilbert_abstract.txt"),
         "w", encoding="utf-8").write(abstract)

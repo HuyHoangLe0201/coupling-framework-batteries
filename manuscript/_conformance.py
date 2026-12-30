@@ -2,7 +2,11 @@
 """Conformance check against the task-6 hard-requirement list."""
 import io, re
 
-P = r"C:\Users\Le Huy Hoang\OneDrive\Tài liệu\deepseek-harness\default-workspace\research\08-manuscript\manuscript.md"
+import os as _os
+
+_HERE = _os.environ.get("MANUSCRIPT_DIR") or _os.path.dirname(_os.path.abspath(__file__))
+
+P = _os.path.join(_HERE, "manuscript.md")
 ms = io.open(P, encoding="utf-8").read()
 body = ms[: ms.find("\n## References")]
 refs = ms[ms.find("\n## References"):]

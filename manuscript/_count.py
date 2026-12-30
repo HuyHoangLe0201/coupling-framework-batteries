@@ -1,7 +1,11 @@
 import io, re, sys
 
-p = r"C:\Users\Le Huy Hoang\OneDrive\Tài liệu\deepseek-harness\default-workspace\research\08-manuscript\manuscript.md"
-txt = io.open(p, encoding="utf-8").read()
+import os as _os
+
+_HERE = _os.environ.get("MANUSCRIPT_DIR") or _os.path.dirname(_os.path.abspath(__file__))
+
+_p = _os.path.join(_HERE, "manuscript.md")
+txt = io.open(_p, encoding="utf-8").read()
 clean = re.sub(r"</?sup>", "", txt)
 # A horizontal rule following a section body is layout, not prose. Counting it as a
 # whitespace token inflated the abstract by one word (192 instead of 191) and would do
